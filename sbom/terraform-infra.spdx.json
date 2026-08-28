@@ -1,0 +1,158 @@
+{
+  "spdxVersion": "SPDX-2.3",
+  "dataLicense": "CC0-1.0",
+  "SPDXID": "SPDXRef-DOCUMENT",
+  "name": "terraform-infra-sbom",
+  "documentNamespace": "https://github.com/seu-usuario/terraform-infra/sbom/terraform-infra-1.0.0-3e671687",
+  "creationInfo": {
+    "created": "2026-08-27T12:00:00Z",
+    "creators": [
+      "Tool: syft-1.14.0",
+      "Tool: generate_sbom.py-1.0.0",
+      "Person: Seu Nome (seu-email@exemplo.com)"
+    ],
+    "licenseListVersion": "3.24"
+  },
+  "packages": [
+    {
+      "SPDXID": "SPDXRef-Package-root",
+      "name": "terraform-infra",
+      "versionInfo": "1.0.0",
+      "downloadLocation": "https://github.com/seu-usuario/terraform-infra",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "copyrightText": "NOASSERTION",
+      "primaryPackagePurpose": "APPLICATION"
+    },
+    {
+      "SPDXID": "SPDXRef-Package-hashicorp-aws",
+      "name": "hashicorp/aws",
+      "versionInfo": "5.60.0",
+      "downloadLocation": "https://registry.terraform.io/providers/hashicorp/aws/5.60.0",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MPL-2.0",
+      "licenseDeclared": "MPL-2.0",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:terraform/hashicorp/aws@5.60.0"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-hashicorp-azurerm",
+      "name": "hashicorp/azurerm",
+      "versionInfo": "3.116.0",
+      "downloadLocation": "https://registry.terraform.io/providers/hashicorp/azurerm/3.116.0",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MPL-2.0",
+      "licenseDeclared": "MPL-2.0",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:terraform/hashicorp/azurerm@3.116.0"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-hashicorp-google",
+      "name": "hashicorp/google",
+      "versionInfo": "6.5.0",
+      "downloadLocation": "https://registry.terraform.io/providers/hashicorp/google/6.5.0",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MPL-2.0",
+      "licenseDeclared": "MPL-2.0",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:terraform/hashicorp/google@6.5.0"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-hashicorp-kubernetes",
+      "name": "hashicorp/kubernetes",
+      "versionInfo": "2.32.0",
+      "downloadLocation": "https://registry.terraform.io/providers/hashicorp/kubernetes/2.32.0",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MPL-2.0",
+      "licenseDeclared": "MPL-2.0",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:terraform/hashicorp/kubernetes@2.32.0"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-hashicorp-random",
+      "name": "hashicorp/random",
+      "versionInfo": "3.6.3",
+      "downloadLocation": "https://registry.terraform.io/providers/hashicorp/random/3.6.3",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MPL-2.0",
+      "licenseDeclared": "MPL-2.0",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:terraform/hashicorp/random@3.6.3"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-hashicorp-tls",
+      "name": "hashicorp/tls",
+      "versionInfo": "4.0.6",
+      "downloadLocation": "https://registry.terraform.io/providers/hashicorp/tls/4.0.6",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MPL-2.0",
+      "licenseDeclared": "MPL-2.0",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:terraform/hashicorp/tls@4.0.6"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-terraform-aws-modules-vpc",
+      "name": "terraform-aws-modules/vpc/aws",
+      "versionInfo": "5.13.0",
+      "downloadLocation": "https://github.com/terraform-aws-modules/terraform-aws-vpc",
+      "filesAnalyzed": false,
+      "licenseConcluded": "Apache-2.0",
+      "licenseDeclared": "Apache-2.0",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:terraform/terraform-aws-modules/vpc/aws@5.13.0"
+        }
+      ]
+    }
+  ],
+  "relationships": [
+    { "spdxElementId": "SPDXRef-DOCUMENT", "relationshipType": "DESCRIBES", "relatedSpdxElement": "SPDXRef-Package-root" },
+    { "spdxElementId": "SPDXRef-Package-root", "relationshipType": "DEPENDS_ON", "relatedSpdxElement": "SPDXRef-Package-hashicorp-aws" },
+    { "spdxElementId": "SPDXRef-Package-root", "relationshipType": "DEPENDS_ON", "relatedSpdxElement": "SPDXRef-Package-hashicorp-azurerm" },
+    { "spdxElementId": "SPDXRef-Package-root", "relationshipType": "DEPENDS_ON", "relatedSpdxElement": "SPDXRef-Package-hashicorp-google" },
+    { "spdxElementId": "SPDXRef-Package-root", "relationshipType": "DEPENDS_ON", "relatedSpdxElement": "SPDXRef-Package-hashicorp-kubernetes" },
+    { "spdxElementId": "SPDXRef-Package-root", "relationshipType": "DEPENDS_ON", "relatedSpdxElement": "SPDXRef-Package-hashicorp-random" },
+    { "spdxElementId": "SPDXRef-Package-root", "relationshipType": "DEPENDS_ON", "relatedSpdxElement": "SPDXRef-Package-hashicorp-tls" },
+    { "spdxElementId": "SPDXRef-Package-root", "relationshipType": "DEPENDS_ON", "relatedSpdxElement": "SPDXRef-Package-terraform-aws-modules-vpc" }
+  ]
+}

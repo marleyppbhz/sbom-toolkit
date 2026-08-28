@@ -1,0 +1,150 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.5",
+  "serialNumber": "urn:uuid:3e671687-395b-41f5-a30f-a58921a69b79",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2026-08-27T12:00:00Z",
+    "tools": [
+      {
+        "vendor": "anchore",
+        "name": "syft",
+        "version": "1.14.0"
+      },
+      {
+        "vendor": "seu-usuario",
+        "name": "generate_sbom.py",
+        "version": "1.0.0"
+      }
+    ],
+    "authors": [
+      {
+        "name": "Seu Nome",
+        "email": "seu-email@exemplo.com"
+      }
+    ],
+    "component": {
+      "type": "application",
+      "bom-ref": "terraform-infra-root",
+      "name": "terraform-infra",
+      "version": "1.0.0",
+      "description": "Infraestrutura como código (IaC) provisionada via Terraform",
+      "licenses": [
+        { "license": { "id": "MIT" } }
+      ]
+    }
+  },
+  "components": [
+    {
+      "type": "library",
+      "bom-ref": "pkg:terraform/hashicorp/aws@5.60.0",
+      "group": "hashicorp",
+      "name": "aws",
+      "version": "5.60.0",
+      "description": "Provider oficial da HashiCorp para provisionamento de recursos AWS",
+      "purl": "pkg:terraform/hashicorp/aws@5.60.0",
+      "licenses": [
+        { "license": { "id": "MPL-2.0" } }
+      ],
+      "externalReferences": [
+        { "type": "vcs", "url": "https://github.com/hashicorp/terraform-provider-aws" },
+        { "type": "website", "url": "https://registry.terraform.io/providers/hashicorp/aws/latest" }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:terraform/hashicorp/azurerm@3.116.0",
+      "group": "hashicorp",
+      "name": "azurerm",
+      "version": "3.116.0",
+      "description": "Provider oficial da HashiCorp para Microsoft Azure",
+      "purl": "pkg:terraform/hashicorp/azurerm@3.116.0",
+      "licenses": [
+        { "license": { "id": "MPL-2.0" } }
+      ],
+      "externalReferences": [
+        { "type": "vcs", "url": "https://github.com/hashicorp/terraform-provider-azurerm" }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:terraform/hashicorp/google@6.5.0",
+      "group": "hashicorp",
+      "name": "google",
+      "version": "6.5.0",
+      "description": "Provider oficial da HashiCorp para Google Cloud Platform",
+      "purl": "pkg:terraform/hashicorp/google@6.5.0",
+      "licenses": [
+        { "license": { "id": "MPL-2.0" } }
+      ],
+      "externalReferences": [
+        { "type": "vcs", "url": "https://github.com/hashicorp/terraform-provider-google" }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:terraform/hashicorp/kubernetes@2.32.0",
+      "group": "hashicorp",
+      "name": "kubernetes",
+      "version": "2.32.0",
+      "description": "Provider para gerenciamento de recursos Kubernetes",
+      "purl": "pkg:terraform/hashicorp/kubernetes@2.32.0",
+      "licenses": [
+        { "license": { "id": "MPL-2.0" } }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:terraform/hashicorp/random@3.6.3",
+      "group": "hashicorp",
+      "name": "random",
+      "version": "3.6.3",
+      "description": "Provider utilitário para geração de valores aleatórios",
+      "purl": "pkg:terraform/hashicorp/random@3.6.3",
+      "licenses": [
+        { "license": { "id": "MPL-2.0" } }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:terraform/hashicorp/tls@4.0.6",
+      "group": "hashicorp",
+      "name": "tls",
+      "version": "4.0.6",
+      "description": "Provider utilitário para geração de certificados e chaves TLS",
+      "purl": "pkg:terraform/hashicorp/tls@4.0.6",
+      "licenses": [
+        { "license": { "id": "MPL-2.0" } }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:terraform/terraform-aws-modules/vpc/aws@5.13.0",
+      "group": "terraform-aws-modules",
+      "name": "vpc",
+      "version": "5.13.0",
+      "description": "Módulo comunitário para provisionamento de VPCs na AWS",
+      "purl": "pkg:terraform/terraform-aws-modules/vpc/aws@5.13.0",
+      "licenses": [
+        { "license": { "id": "Apache-2.0" } }
+      ],
+      "externalReferences": [
+        { "type": "vcs", "url": "https://github.com/terraform-aws-modules/terraform-aws-vpc" }
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "terraform-infra-root",
+      "dependsOn": [
+        "pkg:terraform/hashicorp/aws@5.60.0",
+        "pkg:terraform/hashicorp/azurerm@3.116.0",
+        "pkg:terraform/hashicorp/google@6.5.0",
+        "pkg:terraform/hashicorp/kubernetes@2.32.0",
+        "pkg:terraform/hashicorp/random@3.6.3",
+        "pkg:terraform/hashicorp/tls@4.0.6",
+        "pkg:terraform/terraform-aws-modules/vpc/aws@5.13.0"
+      ]
+    }
+  ]
+}
